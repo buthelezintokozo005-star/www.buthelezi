@@ -1,0 +1,132 @@
+```html id="c8m4qs"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>University of Ntokozo Buthelezi</title>
+
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #e3f2fd, #f4f6f9);
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #002147, #0056b3);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* Container */
+.container {
+  width: 380px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #0056b3;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,86,179,0.3);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #0056b3, #007bff);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #003d80, #0056b3);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎓 University of Ntokozo Buthelezi</h1>
+  <p>Student Application Portal</p>
+</header>
+
+<div class="container">
+  <form onsubmit="submitForm(event)">
+    
+    <label>Name</label>
+    <input type="text" placeholder="Enter your name" required>
+
+    <label>Surname</label>
+    <input type="text" placeholder="Enter your surname" required>
+
+    <label>Email Address</label>
+    <input type="email" placeholder="Enter your email address" required>
+
+    <label>Current Status</label>
+    <select required>
+      <option value="">Select your current status</option>
+      <option>High School Student</option>
+      <option>Undergraduate</option>
+      <option>Graduate</option>
+      <option>Working Professional</option>
+    </select>
+
+    <button type="submit">Submit Application</button>
+  
+  </form>
+</div>
+
+<footer>
+  © 2026 University of Ntokozo Buthelezi
+</footer>
+
+<script>
+function submitForm(event) {
+  event.preventDefault();
+  alert("Application submitted successfully!");
+}
+</script>
+
+</body>
+</html>
+```
